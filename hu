@@ -1,0 +1,157 @@
+repeat task.wait() until game:IsLoaded() and game.Players.LocalPlayer
+
+getgenv().Key = ""
+
+getgenv().SettingFarm = {
+
+    ["Hide UI"] = true,
+
+    ["Reset Teleport"] = {
+
+        ["Enabled"] = false,
+
+        ["Delay Reset"] = 3,
+
+        ["Item Dont Reset"] = {
+
+            ["Fruit"] = {
+
+                ["Enabled"] = true,
+
+                ["All Fruit"] = true, 
+
+                ["Select Fruit"] = {
+
+                    ["Enabled"] = false,
+
+                    ["Fruit"] = {},
+
+                },
+
+            },
+
+        },
+
+    },
+
+    ["White Screen"] = false,
+
+    ["Lock Fps"] = {
+
+        ["Enabled"] = true,
+
+        ["FPS"] = 30,
+
+    },
+
+    ["Get Items"] = {
+
+        ["Saber"] = true,
+
+        ["Godhuman"] =  true,
+
+        ["Skull Guitar"] = true,
+
+        ["Mirror Fractal"] = true,
+
+        ["Cursed Dual Katana"] = true,
+
+        ["Upgrade Race V2-V3"] = true,
+
+        ["Auto Pull Lever"] = true,
+
+        ["Shark Anchor"] = true,
+
+    },
+
+    ["Farm Fragments"] = {
+
+        ["Enabled"]  = false,
+
+        ["Fragment"] = 50000,
+
+    },
+
+    ["Auto Chat"] = {
+
+        ["Enabled"] = true,
+
+        ["Text"] = "C.à.y t.h.u.ê i.b f.b M.o.o.n.g B.á X.ô.i",
+
+    },
+
+    ["Auto Summon Rip Indra"] = false,
+
+    ["Select Hop"] = { 
+
+        ["Hop Server If Have Player Near"] = false, 
+
+        ["Hop Find Rip Indra Get Valkyrie Helm or Get Tushita"] = true, 
+
+        ["Hop Find Dough King Get Mirror Fractal"] = true,
+
+        ["Hop Find Raids Castle [CDK]"] = true,
+
+        ["Hop Find Cake Queen [CDK]"] = true,
+
+        ["Hop Find Soul Reaper [CDK]"] = true,
+
+        ["Hop Find Darkbeard [SG]"] = true,
+
+        ["Hop Find Mirage [ Pull Lever ]"] = true,
+
+    },
+
+    ["Farm Mastery"] = {
+
+        ["Melee"] = false,
+
+        ["Sword"] = false,
+
+    },
+
+    ["Buy Haki"] = {
+
+        ["Enhancement"] = false,
+
+        ["Skyjump"] = true,
+
+        ["Flash Step"] = true,
+
+        ["Observation"] = true,
+
+    },       
+
+    ["Sniper Fruit Shop"] = {
+
+        ["Enabled"] = true,
+
+        ["Fruit"] = {
+
+            "Leopard-Leopard",
+
+            "Kitsune-Kitsune",
+
+            "Dough-Dough",
+
+            "Yeti-Yeti",
+
+            "Gas-Gas",
+
+            "Dragon-Dragon"
+
+        },
+
+    },
+
+    ["Lock Fruit"] = {},
+
+    ["Webhook"] = {
+
+        ["Enabled"] = true,
+
+        ["WebhookUrl"] = "DAN_LINK_WEBHOOK_VAO_DAY",
+
+    }
+
+}
